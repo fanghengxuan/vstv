@@ -10,9 +10,17 @@
 <br>
 🚀 <strong>体积不足 10MB</strong> | ⚡ <strong>秒开体验</strong> | 📺 <strong>支持 4K/组播/回看</strong> | 🤖 <strong>AI 实时字幕</strong>
 <br>
-📖 <a href="https://github.com/vesaaa/vstv/blob/main/docs/README.md"><strong>使用帮助</strong></a> | 💬 <a href="https://t.me/vsshare_chat"><strong>Telegram 交流群</strong></a>
+📖 <a href="https://github.com/vesaaa/vstv/blob/main/docs/README.md"><strong>使用帮助</strong></a> | 💬 <a href="https://t.me/vsshare_chat"><strong>Telegram 交流群</strong></a> | 🌐 <a href="README.en.md"><strong>English</strong></a>
 </div>
 </div>
+
+> [!TIP]
+> **年末优惠：VsTV 苹果版 Pro 终身买断，原价 $4.99，现在只要 $2.99**
+>
+> - 一次买断，不是订阅；同一个 Apple 账号下 iPhone、iPad、Mac、Apple TV 全部通用。
+> - 解锁 AI 字幕、回看、画中画、不限直播源数量、手机和电视互传直播源。基础功能免费，装好先送 7 天完整试用。
+> - **领取**：在 iPhone / iPad / Mac 上点 **[用优惠码 VSTV299 购买](https://apps.apple.com/redeem?ctx=offercodes&id=6837317396&code=VSTV299)**；或者在 App Store 点右上角头像 →「兑换礼品卡或代码」，输入 **`VSTV299`**。Apple TV 不用另买，用同一个账号登录就有。
+> - 优惠码共 500 份，用完即止。下载：[App Store](https://apps.apple.com/app/id6837317396)（中国大陆区暂未上架）。安卓版继续免费。
 
 **VsTV** 让你在 **智能电视、电视盒子、平板或手机** 上收看直播频道：选台、换台、多线路、节目单、回看、精选频道、分屏、AI 字幕等常见需求都可在应用内完成。
 
